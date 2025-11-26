@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sustainability-metrics-ak17"
+version = "0.1.0"
+description = "Reusable sustainability analytics library for Django and Python projects."
+readme = "README.md"
+authors = [{ name = "Anurag K", email = "khanapurkaranurag@gmail.com" }]
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["Django>=4.0"]
+keywords = ["sustainability", "django", "analytics", "metrics", "ak17"]
+

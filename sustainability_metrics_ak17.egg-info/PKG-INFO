@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: sustainability-metrics-ak17
+Version: 0.1.0
+Summary: Reusable sustainability analytics library for Django and Python projects.
+Author-email: Anurag K <khanapurkaranurag@gmail.com>
+License: MIT
+Keywords: sustainability,django,analytics,metrics,ak17
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: Django>=4.0
