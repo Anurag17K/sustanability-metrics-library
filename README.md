@@ -1,7 +1,6 @@
 # sustanability-metrics-library
 sustainability_metrics_ak17 is a lightweight, reusable Python library designed to calculate sustainability performance metrics for manufacturing or production operations. It abstracts the computation of key environmental indicators so that they can be used both inside Django projects or in any Python environment.
 
-Absolutely! Here’s a **full, single `README.md`** file you can copy and paste entirely:
 
 ````markdown
 # sustainability_metrics_ak17
@@ -137,11 +136,4 @@ Returns a dictionary with calculated metrics:
 
 MIT License. Free to use, modify, and distribute.
 
-```
-
----
-
-If you want, I can **also make a slightly more professional version** with badges, example images, and a usage table so it looks like a real open-source library README.  
-
-Do you want me to do that?
 ```
